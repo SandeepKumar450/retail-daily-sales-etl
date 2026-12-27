@@ -1,0 +1,7 @@
+poms/
+temp/
+.JETEmitters/
+.metadata/
+code/routines/system/
+*.log
+*.bak

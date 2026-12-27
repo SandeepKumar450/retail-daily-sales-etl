@@ -1,0 +1,32 @@
+{
+  "itemId" : "_w4XJoAEWEfK-E8ACQyWWnw",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_9xGrwAEYEfK-E8ACQyWWnw",
+    "parameterList" : [ {
+      "id" : "_9xtIsgEYEfK-E8ACQyWWnw",
+      "name" : "archive_dir"
+    }, {
+      "id" : "_9xtItAEYEfK-E8ACQyWWnw",
+      "name" : "db_host"
+    }, {
+      "id" : "_9xtItQEYEfK-E8ACQyWWnw",
+      "name" : "db_name"
+    }, {
+      "id" : "_9xtIuAEYEfK-E8ACQyWWnw",
+      "name" : "db_password"
+    }, {
+      "id" : "_9xtItgEYEfK-E8ACQyWWnw",
+      "name" : "db_port"
+    }, {
+      "id" : "_9xtItwEYEfK-E8ACQyWWnw",
+      "name" : "db_user"
+    }, {
+      "id" : "_9xtIswEYEfK-E8ACQyWWnw",
+      "name" : "error_dir"
+    }, {
+      "id" : "_9xtIsQEYEfK-E8ACQyWWnw",
+      "name" : "source_dir"
+    } ]
+  } ]
+}
