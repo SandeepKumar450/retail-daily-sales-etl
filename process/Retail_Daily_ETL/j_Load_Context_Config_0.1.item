@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
   <context confirmationNeeded="false" name="Default">
-    <contextParameter comment="" name="archive_dir" prompt="archive_dir?" promptNeeded="false" repositoryContextId="_9xGrwAEYEfK-E8ACQyWWnw" type="id_String" value="" internalId="_d8GwMAG0EfK-E8ACQyWWnw"/>
+    <contextParameter comment="" name="staging_dir" prompt="staging_dir?" promptNeeded="false" repositoryContextId="_9xGrwAEYEfK-E8ACQyWWnw" type="id_String" value="" internalId="_d8GwMAG0EfK-E8ACQyWWnw"/>
     <contextParameter comment="" name="db_host" prompt="db_host?" promptNeeded="false" repositoryContextId="_9xGrwAEYEfK-E8ACQyWWnw" type="id_String" value="" internalId="_d8GwMQG0EfK-E8ACQyWWnw"/>
     <contextParameter comment="" name="db_name" prompt="db_name?" promptNeeded="false" repositoryContextId="_9xGrwAEYEfK-E8ACQyWWnw" type="id_String" value="" internalId="_d8GwMgG0EfK-E8ACQyWWnw"/>
     <contextParameter comment="" name="db_password" prompt="db_password?" promptNeeded="false" repositoryContextId="_9xGrwAEYEfK-E8ACQyWWnw" type="id_String" value="" internalId="_d8GwMwG0EfK-E8ACQyWWnw"/>
@@ -52,7 +52,7 @@
     <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:Dsq6YqalmBEfGXUKr1TmMJN6WlnRaO2X2ETE1vax" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:a1Lui9LlS40l88ZCVrHWLRKclSj+QXHQ2MfTsnR5" show="false"/>
     <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
@@ -87,7 +87,7 @@
     <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:NSvos9Duny4MMYarofV/SBbbo8XCpr4z33FVNbCj" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:QSwOJGhZASkI/il1p/IPWcKaq1O7EjC8ARHeQL9s" show="false"/>
     <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
@@ -188,7 +188,7 @@
   </node>
   <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="224" posY="352">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
-    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(&quot;==========================================&quot;);&#xA;System.out.println(&quot;Context Configuration Loaded Successfully:&quot;);&#xA;System.out.println(&quot;Source Dir  : &quot; + context.source_dir);&#xA;System.out.println(&quot;Archive Dir : &quot; + context.archive_dir);&#xA;System.out.println(&quot;Error Dir   : &quot; + context.error_dir);&#xA;System.out.println(&quot;DB Host     : &quot; + context.db_host + &quot;:&quot; + context.db_port);&#xA;System.out.println(&quot;DB Name     : &quot; + context.db_name);&#xA;System.out.println(&quot;DB User     : &quot; + context.db_user);&#xA;System.out.println(&quot;==========================================&quot;);"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(&quot;==========================================&quot;);&#xA;System.out.println(&quot;Context Configuration Loaded Successfully:&quot;);&#xA;System.out.println(&quot;Source Dir  : &quot; + context.source_dir);&#xA;System.out.println(&quot;AStaging Dir : &quot; + context.staging_dir);&#xA;System.out.println(&quot;Error Dir   : &quot; + context.error_dir);&#xA;System.out.println(&quot;DB Host     : &quot; + context.db_host + &quot;:&quot; + context.db_port);&#xA;System.out.println(&quot;DB Name     : &quot; + context.db_name);&#xA;System.out.println(&quot;DB User     : &quot; + context.db_user);&#xA;System.out.println(&quot;==========================================&quot;);"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tJava_1">

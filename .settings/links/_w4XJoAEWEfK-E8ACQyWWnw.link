@@ -5,7 +5,7 @@
     "repoId" : "_9xGrwAEYEfK-E8ACQyWWnw",
     "parameterList" : [ {
       "id" : "_9xtIsgEYEfK-E8ACQyWWnw",
-      "name" : "archive_dir"
+      "name" : "staging_dir"
     }, {
       "id" : "_9xtItAEYEfK-E8ACQyWWnw",
       "name" : "db_host"

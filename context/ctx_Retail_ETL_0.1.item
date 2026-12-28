@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_9xtIsAEYEfK-E8ACQyWWnw" confirmationNeeded="false" name="Default">
   <contextParameter xmi:id="_9xtIsQEYEfK-E8ACQyWWnw" comment="" name="source_dir" prompt="source_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
-  <contextParameter xmi:id="_9xtIsgEYEfK-E8ACQyWWnw" comment="" name="archive_dir" prompt="archive_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_9xtIsgEYEfK-E8ACQyWWnw" comment="" name="staging_dir" prompt="staging_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_9xtIswEYEfK-E8ACQyWWnw" comment="" name="error_dir" prompt="error_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_9xtItAEYEfK-E8ACQyWWnw" comment="" name="db_host" prompt="db_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_9xtItQEYEfK-E8ACQyWWnw" comment="" name="db_name" prompt="db_name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
